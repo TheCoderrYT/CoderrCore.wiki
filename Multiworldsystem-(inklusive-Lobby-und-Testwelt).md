@@ -1,13 +1,13 @@
 Das Plugin macht es möglich mehr als eine Welt auf dem Server zu betreten. Standardmäßig wird der Spieler beim ersten Betreten in die Lobby teleportiert, welche immer geladen ist.<br>
 Für jede Welt werden Spielstände wie Position, Spielmodus, Inventar, Herzen, Hunger, XP/Level, Respawnpunkt und aktiven Effekte separat gespeichert. Das bedeutet, dass bei jedem Teleport in eine andere Welt sich diese Spielstände anpassen.<br>
-### Teleportieren in Welten ###
+# Teleportieren in Welten #
 Durch den Command `/world` kann ein Spieler sich in verschiedene Welten teleportieren.<br>
 `/world` teleportiert den Spieler in die standard Überleben-Welt des Servers.<br>
 `/world [Weltname]` teleportiert den Spieler in die als Argument angegebene Welt.<br>
-### Bearbeiten und Erzeugen von Welten ###
+## Bearbeiten und Erzeugen von Welten ##
 Das Bearbeiten der Welteinstellungen kann über die `worlds.yml` erfolgen oder durch den `/settings` Command für die aktuelle Welt.<br>
 Das Erzeugen einer Welt kann durch den `/world` Command oder über die `worlds.yml` erfolgen.<br>
-#### Erzeugen einer Welt durch den `/world` Command ####
+## Erzeugen einer Welt durch den `/world` Command ##
 `/world create [Weltname] [Spielmodus] [Welttyp] [Schwierigkeitsgrad] [Hardcore] [Nether-Dimension] [End-Dimension] [Schaden] [Sättigkeit]`<br>
 Argumente
 - `Weltname` Namen der Welt
@@ -19,7 +19,7 @@ Argumente
 - `End-Dimension` Ob die End-Dimension mit geladen werden soll. Andernfalls kann sie nicht betreten werden. <br>`true|false`
 - `Schaden` Ob die Spieler Schäden bekommen können. <br>`true|false`
 - `Sättigung` Ob die Spieler keinen Hunger bekommen können. <br>`true|false
-#### Erzeugen einer Welt durch die `worlds.yml` Datei ####
+## Erzeugen einer Welt durch die `worlds.yml` Datei ##
 ```
 weltname:
   enabled: true
