@@ -1,4 +1,3 @@
-# CoderrCore
 Welcome to the CoderrCore wiki!
 ## Inhalt ##
 - Multiworldsystem (inklusive Lobby und Testwelt)
