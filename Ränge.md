@@ -6,7 +6,7 @@ Die Farben und Ranglevel der Ränge sind:
 2. Premium: Gold
 3. VIP: Violett
 4. Admin: Dunkelrot
-### permissions.yml ###
+# permissions.yml #
 In der `permissions.yml` werden die Berechtigungen (Permissions) der Spielergruppen festgelegt.
 Der Aufbau der Datei wird automatisch, wenn die Datei nicht vorhanden ist, erstellt und mit Standardberechtigungen gefüllt. Diese Standardberechtigungen können entfernt, bearbeitet und ergänzt werden. Wichtig ist dabei die Syntax der Datei beizubehalten.<br>
 Standardaufbau der Datei:
