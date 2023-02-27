@@ -1,5 +1,5 @@
 Welcome to the CoderrCore wiki!
-## Inhalt ##
+# Inhalt #
 - Multiworldsystem (inklusive Lobby und Testwelt)
 - Rangsystem (inklusive Permissions)
 - Anpassbares Farbtheme (Chat, Tablist)
