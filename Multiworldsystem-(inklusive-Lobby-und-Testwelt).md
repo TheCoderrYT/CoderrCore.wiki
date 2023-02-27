@@ -4,7 +4,7 @@ Für jede Welt werden Spielstände wie Position, Spielmodus, Inventar, Herzen, H
 Durch den Command `/world` kann ein Spieler sich in verschiedene Welten teleportieren.<br>
 `/world` teleportiert den Spieler in die standard Überleben-Welt des Servers.<br>
 `/world [Weltname]` teleportiert den Spieler in die als Argument angegebene Welt.<br>
-## Bearbeiten und Erzeugen von Welten ##
+# Bearbeiten und Erzeugen von Welten #
 Das Bearbeiten der Welteinstellungen kann über die `worlds.yml` erfolgen oder durch den `/settings` Command für die aktuelle Welt.<br>
 Das Erzeugen einer Welt kann durch den `/world` Command oder über die `worlds.yml` erfolgen.<br>
 ## Erzeugen einer Welt durch den `/world` Command ##
