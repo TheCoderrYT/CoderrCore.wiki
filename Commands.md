@@ -1,4 +1,3 @@
-## Commands ##
 <> bedeutet, dass das Argument erforderlich ist.<br>
 [] bedeutet, dass das Argument angegeben werden kann.
 ### /defaultgamemode ###
